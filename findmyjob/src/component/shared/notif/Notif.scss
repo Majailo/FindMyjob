@@ -1,0 +1,50 @@
+.app-notif {
+    display: flex;
+    width: 250px;
+    min-height: 100px;
+    position: absolute;
+    top: 58px;
+    right: 0;
+    color: black;
+    border-radius: 8px;
+    box-shadow: -5px 4px 5px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    padding-left: 6px;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    animation: show_notif 300ms ease-in-out, hide_notif 300ms 2s ease-in-out forwards;
+
+
+    &-container {
+        text-align: left;
+        width: 200px;
+        line-height: 14px;
+    }
+
+    &-check {
+        margin: 0 10px 20px
+    }
+}
+
+@keyframes show_notif {
+  from {
+    transform: translateX(300px); /* part de la droite */
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes hide_notif {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(300px);
+    opacity: 0;
+  }
+}

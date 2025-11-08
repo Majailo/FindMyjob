@@ -1,0 +1,135 @@
+$height: 54px;
+
+.app-navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 1px solid rgb(128, 128, 128, 0.2);
+    height: $height;
+    background-color: white;
+    top: 0;
+    left: 0;
+    position: fixed;
+    width: 100%;
+
+    &-marge {
+        margin-top: $height + 1;
+    }
+
+    &-container {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+
+        &_link {
+            text-decoration: none;
+            color: black;
+            position: relative;
+        }
+
+        &_link:hover {
+            color: purple;
+        }
+
+        &_link:hover::after {
+            content: '';
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 2px;
+            background-color: purple;
+            position: absolute;
+            animation: after_undeline 180ms ease-in-out;
+        }
+    }
+
+    &-container {
+        display: flex;
+
+        &_connexion, &_shared {
+            border: 0 solid rgb(128, 128, 128, 0.2);
+            border-radius: 8px;
+            width: max-content;
+            padding: 0 16px 0 16px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        &_connexion:hover, &_shared:hover {
+            animation: grows 200ms ease-in-out;
+            transform: scale(1.1);
+        }
+
+        &_connexion:not(hover), &_shared:not(hover) {
+            animation: roughOut 200ms ease-in-out;
+            transform: scale(1);
+        }
+
+        &_connexion {
+            background-color: white;
+            border: 1px solid rgb(128, 128, 128, 0.2);
+            height: 30px;
+        }
+
+        &_shared {
+            padding: 0 16px 0 16px;
+        }
+    }
+}
+
+@keyframes after_undeline {
+    0% {
+        width: 0%;
+    }
+    20% {
+        width: 20%;
+    }
+    40% {
+        width: 40%;
+    }
+    60% {
+        width: 60%;
+    }
+    80% {
+        width: 80%;
+    }
+    100% {
+        width: 100%;
+    }
+}
+
+@keyframes grows {
+    0% {
+        transform: scale(1);
+    }
+    25% {
+        transform: scale(1.03);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    75% {
+        transform: scale(1.07);
+    }
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes roughOut {
+    0% {
+        transform: scale(1.1);
+    }
+    25% {
+        transform: scale(1.07);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    75% {
+        transform: scale(1.03);
+    }
+    100% {
+        transform: scale(1);
+    }
+}

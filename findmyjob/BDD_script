@@ -1,0 +1,30 @@
+BEGIN;
+-- Companie
+
+
+INSERT INTO public.companie (name, headquarters, enable, email, password)
+VALUES
+($$Evil company$$, $$Paris$$, true, $$recrutement@evilcorp.fr$$, $$Evil!$$),
+
+
+--Utilisateur 
+
+
+INSERT INTO public.users (name, surname, email, password, phone, address, birth, enable, role)
+VALUES
+($$Pierre$$, $$Martin$$, $$pierre.martin@example.com$$, $$pmartin$$, $$065555555$$, $$12 rue de la Paix, Paris$$, $$1988-03-14$$, true, user),
+
+
+--Annonces (advertissement)
+
+INSERT INTO public.advertissement (contract, job, city, salary, workmode, email, publication, fin, enable, id_companie)
+VALUES
+($$CDI$$, $$Développeur Back-end$$, $$Paris$$, $$45000$$::money, $$Présentiel$$, $$recrutement@evilcorp.fr$$, $$2025-09-01$$, $$2025-10-01$$, true, (SELECT id_companie FROM public.companie WHERE name = $$Evil company$$ LIMIT 1)),
+
+--détails d'annonce
+
+INSERT INTO public.detail (description, degree, experience, sector, id_advertissement)
+VALUES
+($$Développement d'API, maintien des services back-end$$, $$Bac+3$$, 2, $$Informatique$$, (SELECT a.id_advertissement FROM public.advertissement a JOIN public.companie c ON a.id_companie = c.id_companie WHERE a.job = $$Développeur Back-end$$ AND c.name = $$Novatis Tech$$ LIMIT 1)),
+
+COMMIT;

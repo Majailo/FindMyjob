@@ -1,0 +1,33 @@
+.app-card{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    width: 76%;
+
+    &-content {
+        display: flex;
+        align-items: center;
+        padding: 10px;
+        font-size: 18px;
+        gap: 20px;
+        min-width: 1200px;
+        width: max-content;
+        height: 40px;
+        border-top-left-radius: 12px;
+        background-color: rgb(209, 209, 209);
+
+        &_input {
+            width: 120px;
+        }
+
+        &-form {
+            display: flex;
+        }
+    }
+
+    &_btn {
+        width: 80px;
+        height: 100%;
+        cursor: pointer;
+    }
+}

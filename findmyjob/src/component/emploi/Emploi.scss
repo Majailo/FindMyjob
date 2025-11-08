@@ -1,0 +1,111 @@
+.app-emploi {
+  display: flex;
+  text-align: center;
+  align-items: center;
+  background-color: rgb(236, 236, 236);
+  height: 400px;
+  width: 100%;
+  left: 0;
+  position: relative;
+
+  .app-emploi-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+
+    &-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 100%;
+
+      &-research {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+
+        &_input {
+          width: 400px;
+          border-bottom-left-radius: 8px;
+          border-top-left-radius: 8px;
+          outline: none;
+          border: none;
+          height: 40px;
+          padding-left: 16px;
+          font-size: 20px;
+          border: 1px gray solid;
+        }
+
+        &_btn {
+          border-bottom-right-radius: 8px;
+          border-top-right-radius: 8px;
+          outline: none;
+          border: none;
+          cursor: pointer;
+          border-left: 1px solid gray;
+          height: 43px;
+          width: 120px;
+          font-size: 18px;
+          border: 1px gray solid;
+        }
+      }
+    }
+    .app-home-container-research {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+
+      .app-home-container-research _input {
+        width: 400px;
+        border-bottom-left-radius: 8px;
+        border-top-left-radius: 8px;
+        outline: none;
+        border: none;
+        height: 40px;
+        padding-left: 16px;
+        font-size: 20px;
+        border: 1px gray solid;
+      }
+
+      .app-home-container-research_btn {
+        border-bottom-right-radius: 8px;
+        border-top-right-radius: 8px;
+        outline: none;
+        border: none;
+        cursor: pointer;
+        border-left: 1px solid gray;
+        height: 43px;
+        width: 120px;
+        font-size: 18px;
+        border: 1px gray solid;
+      }
+    }
+  }
+}
+
+.AnnonceShort {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  border-radius: 14px;
+}
+
+.test {
+  width: 20%;
+  position: fixed;
+}
+
+.showPrincipal {
+  display: flex;
+  gap: 22%;
+  width: 100%;
+  margin-top: 6%;
+  margin-left: 8%;
+}
+
+.ListBoxAnnonce {
+  justify-content: center;
+  text-align: center;
+  margin-left: 22%;
+}

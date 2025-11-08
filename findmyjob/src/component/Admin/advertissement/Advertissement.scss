@@ -1,0 +1,42 @@
+ul {
+    li {
+        list-style: none;
+    }
+}
+
+.app-advertissement {
+    &_option {
+        margin-left: 40px;
+        font-size: 18px;
+        color: rgb(60, 60, 255);
+        cursor: pointer;
+        background-color: transparent;
+        border: none;
+    }
+
+    &_show {
+        overflow-y: visible;
+        height: max-content;
+    }
+
+    &_hidden {
+        overflow-y: hidden;
+        height: 200px;
+    }
+
+    &-form {
+        display: flex;
+        margin-left: 50px;
+        gap: 20px;
+        &-container {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+
+            &_input {
+                width: 200px;
+                height: 24px;
+            }
+        }
+    }
+}

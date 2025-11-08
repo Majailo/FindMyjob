@@ -1,0 +1,45 @@
+.SelectBarre {
+  flex: 0, 0 40%; /* 0 = pas d’expansion, 0 = pas de contraction, 30% = base  plutot pas mal */
+  background-color: hsl(0, 0%, 100%);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.SelectBarreTitre {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.CheckBox {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.CheckBox::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  width: 100%;
+  background-color: rgb(128, 128, 128, 0.3);
+}
+
+.Diplome, .SalaireInput {
+  margin-bottom: 12px;
+}
+
+.Salaire {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
